@@ -1,7 +1,7 @@
 {
  "patch": "2.2.32",
  "patch_date": "2026-11-29",
- "synced_at": "2026-12-10T09:31:28+00:00",
+ "synced_at": "2026-12-11T10:54:06+00:00",
  "source": "https://mlbbdex.com (Mobile Legends Wiki, CC BY-SA)",
  "note": "Data awal disusun manual. Jalankan sync/sync.py di server untuk menarik roster & item terbaru.",
  "new_heroes": [
